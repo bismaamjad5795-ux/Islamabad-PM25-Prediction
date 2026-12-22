@@ -55,4 +55,5 @@ Linear Regression
 Kaggle: Pakistan Air Quality & Weather (10 Cities)
 
 ## Author
-Student Name: [Your Name]
+Student Name: Bisma Amjad , Sumera Khan
+
